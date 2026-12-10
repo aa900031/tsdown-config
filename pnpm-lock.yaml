@@ -30,7 +30,7 @@ importers:
         specifier: ^20.2.1
         version: 20.2.1(@types/node@24.19.4)(magicast@0.5.3)
       tsdown:
-        specifier: ^0.23.7
+        specifier: ^0.23.8
         version: 0.23.8(typescript@5.9.3)
       typescript:
         specifier: ^5.9.3
